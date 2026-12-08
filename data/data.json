@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-07T17:44:09Z",
+  "lastRun": "2026-12-08T17:20:18Z",
   "assets": [
     {
       "id": "ultra-access",
       "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/ai-ultra-access",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": "2ebfad42fd6d9c795a6f0b3c69179c1f9fe31bf3c7cdf8c742709a308bfcab46",
       "detectedLastUpdated": "2026-12-03",
       "changedSinceLastRun": false,
@@ -13,7 +13,7 @@
     {
       "id": "nblm-licensing",
       "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": "7966ade8583509b7b690d180bd433a8d39f2339cbfc738e49a077409d38f40d7",
       "detectedLastUpdated": "2026-12-03",
       "changedSinceLastRun": false,
@@ -22,7 +22,7 @@
     {
       "id": "nblm-gemini",
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/access-notebooklm",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": "a419112d0e8aae4e8b8f11beaf3149d0201729b491d365c452b998347c41ce0d",
       "detectedLastUpdated": "2026-12-03",
       "changedSinceLastRun": false,
@@ -31,7 +31,7 @@
     {
       "id": "ai-addons",
       "url": "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-google-ai-expansion-add-ons",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": "0ea594b7649c0f6ce5e1ff9cab7b70390ce6f820f810709b66ad7c2697ae03bf",
       "detectedLastUpdated": "2026-12-03",
       "changedSinceLastRun": false,
@@ -40,16 +40,16 @@
     {
       "id": "io-blog",
       "url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
-      "lastChecked": "2026-12-07T17:44:09Z",
-      "contentHash": "0172d93954e1a6652e041359f980fef3c3595ef1fb92924b6b95e9c5c62e827d",
+      "lastChecked": "2026-12-08T17:20:18Z",
+      "contentHash": "17a7fe47f177e9628a9602970d59e4ba590698c457163f9a616c2a821948790d",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "gemini-agent-platform",
       "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": "083b2da6ca3fae768ce1a688ee405706035bb530e25c6c5a2bb6c37ef3728ba2",
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -58,8 +58,8 @@
     {
       "id": "gemini-api-pricing",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "lastChecked": "2026-12-07T17:44:09Z",
-      "contentHash": "535a27ee48e9282a40ce069602e73bec8253d02871c2a998032967104d8385fc",
+      "lastChecked": "2026-12-08T17:20:18Z",
+      "contentHash": "1f2cd9a8bdc570bedb6f4c5220bf130798a8022bdd0701fc68558f6ed8319718",
       "detectedLastUpdated": "2026-10-30",
       "changedSinceLastRun": true,
       "fetchError": null
@@ -67,8 +67,8 @@
     {
       "id": "labs-google",
       "url": "https://labs.google/",
-      "lastChecked": "2026-12-07T17:44:09Z",
-      "contentHash": "495689ffdcfad5c87eab3b4822d15c31fbafec810b41b9c90422fffe22edcb0f",
+      "lastChecked": "2026-12-08T17:20:18Z",
+      "contentHash": "b6471a32868ae92302856ea16c03c02f2c5e0523716711971a7cc9332a148fff",
       "detectedLastUpdated": null,
       "changedSinceLastRun": true,
       "fetchError": null
@@ -76,25 +76,25 @@
     {
       "id": "openai-pricing",
       "url": "https://openai.com/business/pricing/",
-      "lastChecked": "2026-12-07T17:44:09Z",
-      "contentHash": "5417531e53a6356228767ff3e5a54b37f64b857222c5e289db88271c9ff5ad6b",
+      "lastChecked": "2026-12-08T17:20:18Z",
+      "contentHash": "36aedcb64d2577b0ee55c51dfb1508e1ee732a562cb29ee42de18d8298e0f5c1",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "anthropic-pricing",
       "url": "https://claude.com/pricing",
-      "lastChecked": "2026-12-07T17:44:09Z",
-      "contentHash": "f14741e89cd86e82c9cff5737f8fbc4eb0032a314d82c2573de3055f6541b56b",
+      "lastChecked": "2026-12-08T17:20:18Z",
+      "contentHash": "a8ee8529d2c3bb850743a83d37f60766b18f2e834f4f46bbba194a2109cdab52",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "perplexity-pricing",
       "url": "https://www.perplexity.ai/enterprise/pricing",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": null,
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -103,19 +103,19 @@
     {
       "id": "notion-pricing",
       "url": "https://www.notion.com/pricing",
-      "lastChecked": "2026-12-07T17:44:09Z",
-      "contentHash": "2041b88983974c70fcee3ff294b3b273287d6cb4417d943ea0ad721551148e36",
+      "lastChecked": "2026-12-08T17:20:18Z",
+      "contentHash": "9fc28e2b9e19cb0a50244bdd20a0632a07d031d9dd5cd4139a4e5be067078476",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "figma-pricing",
       "url": "https://www.figma.com/pricing/",
-      "lastChecked": "2026-12-07T17:44:09Z",
+      "lastChecked": "2026-12-08T17:20:18Z",
       "contentHash": "c7b42b079448f600981202daa270337ff2e1bc2d1d2e3e14425b6dd9025e69a1",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": true,
+      "changedSinceLastRun": false,
       "fetchError": null
     }
   ]
