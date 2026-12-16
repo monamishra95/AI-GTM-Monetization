@@ -1,19 +1,19 @@
 {
-  "lastRun": "2026-12-14T23:44:14Z",
+  "lastRun": "2026-12-16T01:40:56Z",
   "assets": [
     {
       "id": "ultra-access",
       "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/ai-ultra-access",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "69a12f4858c7e364c1ff5f7e2470931015ef84b2313e54a70644334155ef5802",
-      "detectedLastUpdated": "2026-12-10",
-      "changedSinceLastRun": false,
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "6b1ef49745854a9196281e45a7bd4dfb4f177b4d44588027b8c4edc5493dd76d",
+      "detectedLastUpdated": "2026-12-15",
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "nblm-licensing",
       "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing",
-      "lastChecked": "2026-12-14T23:44:14Z",
+      "lastChecked": "2026-12-16T01:40:56Z",
       "contentHash": "4efe3075939e166a3944aa6bf39deb9a995612cd2f9aceafafe65cc945b7edd5",
       "detectedLastUpdated": "2026-12-10",
       "changedSinceLastRun": false,
@@ -22,53 +22,53 @@
     {
       "id": "nblm-gemini",
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/access-notebooklm",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "8f042f80d9191c267f91563c1a64dce0ac76b4944dd3c3efe37be467b25ace2d",
-      "detectedLastUpdated": "2026-12-10",
-      "changedSinceLastRun": false,
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "dc84688918e2614e78f700e791a774e6c78b0be23f3fff64a28c3b7161e536a3",
+      "detectedLastUpdated": "2026-12-15",
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "ai-addons",
       "url": "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-google-ai-expansion-add-ons",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "c28ac42ee4304593761808b4a04eae96bd4cd911a7ec6cc3d1b855230018d13e",
-      "detectedLastUpdated": "2026-12-10",
-      "changedSinceLastRun": false,
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "60c76f4f9e655624864ebed8232981466704dbefe9c4c64b1dfbfe870dde6228",
+      "detectedLastUpdated": "2026-12-15",
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "io-blog",
       "url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "f5081393adbc8ef9fc2aa2383673751d9fd137e149d7419b7049432e4682282d",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "9ced467dcd4e7b51903da4931e403b5862fd7613e6be206c280f1089bdd826c3",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "gemini-agent-platform",
       "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "53ac5f3f404c1bad8b6ca304765f86454a474167a1ef2c3fb5548fc28d8a4f95",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "7095cbd1b8d0d610e59048fc0759297e124f8d96637b80d38655d75ab16a3522",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "gemini-api-pricing",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "6fe9a5fe4c4520710e24ce84b7745ed4c3025a6873a9a4a96862c0fbd62cafb8",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "e38633eac4ccdb90b78d81ab637a333f4b1ca49d72c7c2d457730dc885a8bee0",
       "detectedLastUpdated": "2026-10-30",
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "labs-google",
       "url": "https://labs.google/",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "97b28735a2d2ef1592bc0d01e8a7adba1ed2867a9f353c8f57a9d1c425e3ece5",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "02e9dd47bf56cd2211a45442d124f0983d86f1887c10a9ff9fc41f7ca3382189",
       "detectedLastUpdated": null,
       "changedSinceLastRun": true,
       "fetchError": null
@@ -76,8 +76,8 @@
     {
       "id": "openai-pricing",
       "url": "https://openai.com/business/pricing/",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "695170e6ea04e2c6cf72f1464ee62ad3793a06c46b5f70889ee30021df72acfb",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "a347fff307117a12d8c2d40bdc106403aeb72ef14d0b0fdaefd05eaf0687a17d",
       "detectedLastUpdated": null,
       "changedSinceLastRun": true,
       "fetchError": null
@@ -85,8 +85,8 @@
     {
       "id": "anthropic-pricing",
       "url": "https://claude.com/pricing",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "4bf7df6ac7710c60d5769acc35001fe55e36a32e32afe1d6928c3f2abb20c01f",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "4c6bab143fd2e3b281330b885c28c35d59d400f9549cb51962314def1660be3e",
       "detectedLastUpdated": null,
       "changedSinceLastRun": true,
       "fetchError": null
@@ -94,7 +94,7 @@
     {
       "id": "perplexity-pricing",
       "url": "https://www.perplexity.ai/enterprise/pricing",
-      "lastChecked": "2026-12-14T23:44:14Z",
+      "lastChecked": "2026-12-16T01:40:56Z",
       "contentHash": null,
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -103,7 +103,7 @@
     {
       "id": "notion-pricing",
       "url": "https://www.notion.com/pricing",
-      "lastChecked": "2026-12-14T23:44:14Z",
+      "lastChecked": "2026-12-16T01:40:56Z",
       "contentHash": "9fc28e2b9e19cb0a50244bdd20a0632a07d031d9dd5cd4139a4e5be067078476",
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -112,10 +112,10 @@
     {
       "id": "figma-pricing",
       "url": "https://www.figma.com/pricing/",
-      "lastChecked": "2026-12-14T23:44:14Z",
-      "contentHash": "c7b42b079448f600981202daa270337ff2e1bc2d1d2e3e14425b6dd9025e69a1",
+      "lastChecked": "2026-12-16T01:40:56Z",
+      "contentHash": "bb3e5c56460eca356a99032d6e566492f2fe20979bb5727860e4b1a1bbb07f0c",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     }
   ]
