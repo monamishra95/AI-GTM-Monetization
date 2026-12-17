@@ -1,55 +1,55 @@
 {
-  "lastRun": "2026-12-16T16:25:12Z",
+  "lastRun": "2026-12-17T11:59:42Z",
   "assets": [
     {
       "id": "ultra-access",
       "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/ai-ultra-access",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": "92e6ffa30dfad05c7501b47c9a98f7c96628ca340fba2762b686edbdc0a588ba",
       "detectedLastUpdated": "2026-12-15",
-      "changedSinceLastRun": true,
+      "changedSinceLastRun": false,
       "fetchError": null
     },
     {
       "id": "nblm-licensing",
       "url": "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/set-up-licensing",
-      "lastChecked": "2026-12-16T16:25:12Z",
-      "contentHash": "4efe3075939e166a3944aa6bf39deb9a995612cd2f9aceafafe65cc945b7edd5",
-      "detectedLastUpdated": "2026-12-10",
-      "changedSinceLastRun": false,
+      "lastChecked": "2026-12-17T11:59:42Z",
+      "contentHash": "ba8f373af6756e2c32adc8702839880873d63d3b977a4fb37670c85f580133b0",
+      "detectedLastUpdated": "2026-12-16",
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "nblm-gemini",
       "url": "https://docs.cloud.google.com/gemini/enterprise/docs/access-notebooklm",
-      "lastChecked": "2026-12-16T16:25:12Z",
-      "contentHash": "dc84688918e2614e78f700e791a774e6c78b0be23f3fff64a28c3b7161e536a3",
-      "detectedLastUpdated": "2026-12-15",
-      "changedSinceLastRun": false,
+      "lastChecked": "2026-12-17T11:59:42Z",
+      "contentHash": "66b0183b3926085e94b138f979fef1f6636e74584eab6f0179944cdf9c302590",
+      "detectedLastUpdated": "2026-12-16",
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "ai-addons",
       "url": "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-google-ai-expansion-add-ons",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": "039b343850c6a60af322822f97ba665a4484ec69b356dfc2550ed3b98ba74757",
       "detectedLastUpdated": "2026-12-15",
-      "changedSinceLastRun": true,
+      "changedSinceLastRun": false,
       "fetchError": null
     },
     {
       "id": "io-blog",
       "url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": "ddfbf0f98c26b5a96d3248295fc1e0426f6b7a0153856cdf3021236ef8adcb9e",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": true,
+      "changedSinceLastRun": false,
       "fetchError": null
     },
     {
       "id": "gemini-agent-platform",
       "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": "7095cbd1b8d0d610e59048fc0759297e124f8d96637b80d38655d75ab16a3522",
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -58,8 +58,8 @@
     {
       "id": "gemini-api-pricing",
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "lastChecked": "2026-12-16T16:25:12Z",
-      "contentHash": "ac503af7e4e687ef2674250a6a8d01d798bd381dfda22cd8bacaa135cc94a99f",
+      "lastChecked": "2026-12-17T11:59:42Z",
+      "contentHash": "61a5753556d6942a5c32eda6c7465389a4fd147b5f16bf13e3da2e8ab09f723a",
       "detectedLastUpdated": "2026-10-30",
       "changedSinceLastRun": true,
       "fetchError": null
@@ -67,17 +67,17 @@
     {
       "id": "labs-google",
       "url": "https://labs.google/",
-      "lastChecked": "2026-12-16T16:25:12Z",
-      "contentHash": "02e9dd47bf56cd2211a45442d124f0983d86f1887c10a9ff9fc41f7ca3382189",
+      "lastChecked": "2026-12-17T11:59:42Z",
+      "contentHash": "6e24b9b65c722c90394096f38030ac62184e27209bfcb87fe9dd6d67a961cffc",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     },
     {
       "id": "openai-pricing",
       "url": "https://openai.com/business/pricing/",
-      "lastChecked": "2026-12-16T16:25:12Z",
-      "contentHash": "9fbf50a185f93322517831877e3e9a776773350fb06c1f476ce7ef1757701b5d",
+      "lastChecked": "2026-12-17T11:59:42Z",
+      "contentHash": "a93e72d5e667c18e125f96dd2a20d463af88f9dbf6712d77ab48f6fec7042b57",
       "detectedLastUpdated": null,
       "changedSinceLastRun": true,
       "fetchError": null
@@ -85,7 +85,7 @@
     {
       "id": "anthropic-pricing",
       "url": "https://claude.com/pricing",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": "4c6bab143fd2e3b281330b885c28c35d59d400f9549cb51962314def1660be3e",
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -94,7 +94,7 @@
     {
       "id": "perplexity-pricing",
       "url": "https://www.perplexity.ai/enterprise/pricing",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": null,
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -103,7 +103,7 @@
     {
       "id": "notion-pricing",
       "url": "https://www.notion.com/pricing",
-      "lastChecked": "2026-12-16T16:25:12Z",
+      "lastChecked": "2026-12-17T11:59:42Z",
       "contentHash": "9fc28e2b9e19cb0a50244bdd20a0632a07d031d9dd5cd4139a4e5be067078476",
       "detectedLastUpdated": null,
       "changedSinceLastRun": false,
@@ -112,10 +112,10 @@
     {
       "id": "figma-pricing",
       "url": "https://www.figma.com/pricing/",
-      "lastChecked": "2026-12-16T16:25:12Z",
-      "contentHash": "bb3e5c56460eca356a99032d6e566492f2fe20979bb5727860e4b1a1bbb07f0c",
+      "lastChecked": "2026-12-17T11:59:42Z",
+      "contentHash": "29179429d546fed3519511741de5c7371a0fa591189dab2891730f7f57f5e6b8",
       "detectedLastUpdated": null,
-      "changedSinceLastRun": false,
+      "changedSinceLastRun": true,
       "fetchError": null
     }
   ]
